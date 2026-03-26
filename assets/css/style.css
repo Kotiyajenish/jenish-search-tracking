@@ -1,0 +1,8 @@
+.new-header {
+    display: flex;
+    align-items: center;
+}
+
+.search-file {
+    margin-left: auto;
+}
